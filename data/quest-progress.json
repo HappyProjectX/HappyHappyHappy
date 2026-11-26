@@ -1,0 +1,17 @@
+{
+  "progress": {
+    "version": 1,
+    "phase": "cache3",
+    "elapsedSeconds": 30,
+    "wireHintLevel": 0,
+    "cache1Verified": true,
+    "cache2Verified": true,
+    "puzzleVerified": true,
+    "qualityMode": "balance",
+    "cameraFocus": "hall",
+    "potionPaletteIndex": 0,
+    "patronusAnimal": "owl",
+    "updatedAt": "2026-11-25T09:40:04.861Z"
+  },
+  "resetAt": "2026-11-24T22:16:43.558Z"
+}

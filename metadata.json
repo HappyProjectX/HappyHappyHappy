@@ -1,0 +1,10 @@
+{
+  "name": "Тайное послание для Миланы и Насти",
+  "description": "Звёздная обсерватория Патронуса: волшебный 3D-квест для Миланы и Насти с Магическим Оком, тайниками и пробуждением Патронуса.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
